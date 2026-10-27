@@ -11,7 +11,6 @@
                     x:DataType="vm:Launcher"
                     x:Name="ThisControl"
                     Icon="/square-gitlab.ico"
-                    Title="{Binding Title}"
                     MinWidth="1024" MinHeight="600">
   <v:ChromelessWindow.Title>
     <MultiBinding Converter="{x:Static c:StringConverters.ToWindowTitle}">
