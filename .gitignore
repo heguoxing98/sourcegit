@@ -1,6 +1,7 @@
 .vs/
 .vscode/
 .idea/
+.answer-me-html/
 
 *.sln.docstates
 *.user
